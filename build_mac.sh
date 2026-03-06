@@ -20,7 +20,7 @@ pyinstaller \
   --windowed \
   --hidden-import requests \
   --collect-data faster_whisper \
-  --name "OfflineSubtitleGenerator" \
+  --name "WhisperSRT" \
   "$ROOT_DIR/app.py"
 
-echo "App built at: $ROOT_DIR/dist/OfflineSubtitleGenerator.app"
+echo "App built at: $ROOT_DIR/dist/WhisperSRT.app"

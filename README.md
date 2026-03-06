@@ -1,4 +1,4 @@
-# Offline Subtitle Generator
+# WhisperSRT
 
 离线 GUI 视频字幕识别工具。选择本地视频，提取音频并生成 `SRT` 字幕，适合中文、英文和中英混合内容。
 
@@ -29,7 +29,7 @@ python app.py
 ```bash
 ./build_mac.sh
 ```
-产物在 `dist/OfflineSubtitleGenerator.app`。
+产物在 `dist/WhisperSRT.app`。
 
 > 提示：`faster-whisper` 依赖的 `av` 在 Python 3.13 上可能没有预编译轮子，建议使用 Python 3.11/3.12。
 > 若已安装 `python3.11`，脚本会自动优先使用它；也可手动指定：

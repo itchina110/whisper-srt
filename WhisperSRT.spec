@@ -25,7 +25,7 @@ exe = EXE(
     a.scripts,
     [],
     exclude_binaries=True,
-    name='OfflineSubtitleGenerator',
+    name='WhisperSRT',
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,
@@ -44,11 +44,11 @@ coll = COLLECT(
     strip=False,
     upx=True,
     upx_exclude=[],
-    name='OfflineSubtitleGenerator',
+    name='WhisperSRT',
 )
 app = BUNDLE(
     coll,
-    name='OfflineSubtitleGenerator.app',
+    name='WhisperSRT.app',
     icon=None,
     bundle_identifier=None,
 )

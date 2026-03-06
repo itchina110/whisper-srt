@@ -133,7 +133,7 @@ class TranscribeWorker(QThread):
 class MainWindow(QWidget):
     def __init__(self) -> None:
         super().__init__()
-        self.setWindowTitle("Offline Subtitle Generator")
+        self.setWindowTitle("WhisperSRT")
         self.resize(720, 460)
 
         self.video_path = ""
